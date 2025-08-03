@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17160000</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="171600">Reclassify Wetness_reclass.tif Value "1 51;2 31;3 14;4 3" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\wetness.tif" DATA</Process></lineage></DataProperties></Esri></metadata>

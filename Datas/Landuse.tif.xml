@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17181800</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="171818">Reclassify Landuse_reclass.tif Value "1 9;2 4;3 2;4 4;5 34;6 8;7 35;8 1" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\Landuse.tif" DATA</Process></lineage></DataProperties></Esri></metadata>

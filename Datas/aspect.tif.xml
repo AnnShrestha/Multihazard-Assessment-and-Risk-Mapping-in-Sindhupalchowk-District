@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17110200</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="171102">Reclassify Aspect_reclass.tif Value "1 3;2 2;3 4;4 11;5 25;6 28;7 16;8 4;9 2" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\aspect.tif" DATA</Process></lineage></DataProperties></Esri></metadata>

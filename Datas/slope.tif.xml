@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17100200</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="171002">Reclassify Slope_reclass.tif Value "1 2;2 6;3 14;4 30;5 46" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\slope.tif" DATA</Process></lineage></DataProperties></Esri></metadata>

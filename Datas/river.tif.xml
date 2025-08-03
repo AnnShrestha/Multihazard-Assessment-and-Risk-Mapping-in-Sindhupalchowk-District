@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17191700</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="171917">Reclassify River_distance_reclass.tif Value "1 17;2 19;3 19;4 17;5 17;6 8" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\river.tif" DATA</Process></lineage></DataProperties></Esri></metadata>

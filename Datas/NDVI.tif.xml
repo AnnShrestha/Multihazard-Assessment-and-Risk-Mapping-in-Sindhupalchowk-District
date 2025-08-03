@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17165100</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="171651">Reclassify NDVI_reclass.tif Value "1 16;2 30;3 32;4 10;5 11" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\NDVI.tif" DATA</Process></lineage></DataProperties></Esri></metadata>

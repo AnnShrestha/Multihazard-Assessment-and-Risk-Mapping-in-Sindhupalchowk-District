@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17253500</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="172535">Reclassify Precipatation_map_reclass.tif Value "1 1;2 24;3 19;4 45;5 9" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\Rainfall.tif" DATA</Process></lineage></DataProperties></Esri></metadata>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20220618</CreaDate><CreaTime>17200500</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\program files (x86)\arcgis\desktop10.8\ArcToolbox\Toolboxes\Spatial Analyst Tools.tbx\Reclassify" Date="20220618" Time="172005">Reclassify Road_distance_reclass.tif Value "1 6;2 13;3 16;4 19;5 26;6 17" "G:\gis maps\ajdai\Sindhupalchowk New\Datas\Road.tif" DATA</Process></lineage></DataProperties></Esri></metadata>
